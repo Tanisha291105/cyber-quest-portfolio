@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Quest - Tanisha Rana Portfolio</title>
+    <meta name="description" content="Interactive portfolio game showcasing Tanisha Rana's professional journey">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="startScreen" class="start-screen">
+        <div class="start-content">
+            <div class="title-section">
+                <h1 class="main-title">CYBER QUEST</h1>
+                <h2 class="subtitle">Tanisha Rana's Digital Universe</h2>
+                <div class="tagline">
+                    <span class="sparkle">✨</span>
+                    <span>Interactive Portfolio Experience</span>
+                    <span class="sparkle">✨</span>
+                </div>
+            </div>
+
+            <div class="stats-preview">
+                <div class="stat-item">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Sections to Unlock</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Challenges Await</div>
+                </div>
+            </div>
+
+            <button id="startGameBtn" class="start-button">
+                <span class="play-icon">▶</span>
+                INITIALIZE QUEST
+            </button>
+
+            <div class="instructions">
+                <p>Complete challenges to unlock portfolio sections and discover Tanisha's professional journey</p>
+                <p class="easter-egg-hint">💡 Try the Konami code for a surprise!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="gameScreen" class="game-screen hidden">
+        <!-- HUD -->
+        <div class="hud">
+            <div class="hud-content">
+                <div class="hud-left">
+                    <h1 class="hud-title">CYBER QUEST</h1>
+                    <div class="level-info">
+                        <span class="zap-icon">⚡</span>
+                        <span id="levelDisplay">Level 1</span>
+                    </div>
+                    <div class="xp-bar">
+                        <span class="xp-label">XP:</span>
+                        <div class="progress-bar">
+                            <div id="xpProgress" class="progress-fill"></div>
+                        </div>
+                        <span id="xpDisplay">0</span>
+                    </div>
+                </div>
+                <div class="hud-right">
+                    <div class="tokens-info">
+                        <span class="star-icon">⭐</span>
+                        <span id="tokensDisplay">0 Tokens</span>
+                    </div>
+                    <button id="soundToggle" class="sound-toggle">🔊</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="container">
+                <!-- Navigation -->
+                <div class="navigation">
+                    <div class="nav-grid" id="navigationGrid">
+                        <!-- Navigation items will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Content Sections -->
+                <div id="contentContainer">
+                    <!-- Content sections will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Challenge Modal -->
+    <div id="challengeModal" class="modal hidden">
+        <div class="modal-content">
+            <div id="challengeContent"></div>
+            <button id="cancelChallenge" class="cancel-btn">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Easter Egg Notification -->
+    <div id="easterEggNotification" class="easter-egg-notification hidden">
+        <p>🎉 Dark Mode Activated! Konami Code Success!</p>
+    </div>
+
+    <!-- Load JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
